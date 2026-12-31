@@ -6,7 +6,11 @@ I built tools in Visual Basic 6 to control multiple PCs from a single console. B
 
 ### Today · Automotive & Systems Engineering
 
-I reverse engineer **Hyundai CAN-FD** signals and optimize [CarrotPilot](https://github.com/ajouatom/openpilot) on comma devices. I use vibe coding to prototype, then replay driving logs and profile CPU usage to decide what to change.
+I reverse engineer **Hyundai CAN-FD** signals and optimize [CarrotPilot](https://github.com/ajouatom/openpilot) on comma devices. I use **Claude Code** and **OpenAI Codex** to prototype changes.
+
+I design the system and use CPU profiles to find bottlenecks. Then I replay driving logs to check whether each change reduces CPU load while preserving message rates.
+
+**Development environment**　Claude Max · ChatGPT Pro 500 · Rust · Python · C++
 
 <details>
 <summary>🇰🇷 <strong>한국어로 읽기</strong></summary>
@@ -17,7 +21,11 @@ I reverse engineer **Hyundai CAN-FD** signals and optimize [CarrotPilot](https:/
 
 #### 현재 · 차량 통신과 시스템 최적화
 
-**현대차 CAN-FD** 신호를 분석하고 [CarrotPilot](https://github.com/ajouatom/openpilot)을 최적화합니다. 바이브 코딩으로 아이디어를 빠르게 시험한 뒤, 직접 주행 로그를 재생하고 CPU 사용률을 측정해 어떤 연산을 줄이고 어떤 처리 주기를 지킬지 판단합니다.
+**현대차 CAN-FD** 신호를 분석하고 comma 기기에서 [CarrotPilot](https://github.com/ajouatom/openpilot)을 최적화합니다. **Claude Code**와 **OpenAI Codex**로 아이디어를 빠르게 구현해 봅니다.
+
+시스템 구조는 직접 설계하고 CPU 프로파일링으로 병목을 찾습니다. 이어서 실제 주행 로그를 재생해 메시지 발행 주기를 유지하면서 CPU 사용률이 줄었는지 확인합니다.
+
+**개발 환경**　Claude Max · ChatGPT Pro 500 · Rust · Python · C++
 
 </details>
 
@@ -30,7 +38,11 @@ I reverse engineer **Hyundai CAN-FD** signals and optimize [CarrotPilot](https:/
 
 #### 现在 · 车辆通信与系统优化
 
-我分析现代汽车的 CAN-FD 信号，优化 CarrotPilot。我用 Vibe Coding 快速验证想法，再亲自回放行车日志，判断哪些计算可以省去、哪些更新频率必须保持。
+我对现代汽车的 **CAN-FD** 信号进行逆向分析，优化 [CarrotPilot](https://github.com/ajouatom/openpilot) 在 comma 设备上的运行效率。我用 **Claude Code** 和 **OpenAI Codex** 快速构建原型。
+
+我亲自设计系统架构，通过 CPU 性能分析定位瓶颈，再回放实车日志，验证每次改动能否在保持消息发布频率的同时降低 CPU 占用率。
+
+**开发环境**　Claude Max · ChatGPT Pro 500 · Rust · Python · C++
 
 </details>
 
