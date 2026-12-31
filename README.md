@@ -10,7 +10,11 @@ I reverse engineer **Hyundai CAN-FD** signals and optimize [CarrotPilot](https:/
 
 I design the system and use CPU profiles to find bottlenecks. Then I replay driving logs to check whether each change reduces CPU load while preserving message rates.
 
-**Development environment**　Claude Max · ChatGPT Pro 500 · Rust · Python · C++
+<p>
+  <strong>Development environment</strong><br>
+  <img src="assets/ai-plans.svg" alt="Claude Max · ChatGPT Pro 500">
+  <img src="assets/languages.svg" alt="Rust · Python · C++">
+</p>
 
 <details>
 <summary>🇰🇷 <strong>한국어로 읽기</strong></summary>
@@ -25,7 +29,11 @@ I design the system and use CPU profiles to find bottlenecks. Then I replay driv
 
 시스템 구조는 직접 설계하고 CPU 프로파일링으로 병목을 찾습니다. 이어서 실제 주행 로그를 재생해 메시지 발행 주기를 유지하면서 CPU 사용률이 줄었는지 확인합니다.
 
-**개발 환경**　Claude Max · ChatGPT Pro 500 · Rust · Python · C++
+<p>
+  <strong>개발 환경</strong><br>
+  <img src="assets/ai-plans.svg" alt="Claude Max · ChatGPT Pro 500">
+  <img src="assets/languages.svg" alt="Rust · Python · C++">
+</p>
 
 </details>
 
@@ -42,7 +50,11 @@ I design the system and use CPU profiles to find bottlenecks. Then I replay driv
 
 我亲自设计系统架构，通过 CPU 性能分析定位瓶颈，再回放实车日志，验证每次改动能否在保持消息发布频率的同时降低 CPU 占用率。
 
-**开发环境**　Claude Max · ChatGPT Pro 500 · Rust · Python · C++
+<p>
+  <strong>开发环境</strong><br>
+  <img src="assets/ai-plans.svg" alt="Claude Max · ChatGPT Pro 500">
+  <img src="assets/languages.svg" alt="Rust · Python · C++">
+</p>
 
 </details>
 
