@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 736 164" width="736" height="164" role="img" aria-labelledby="title desc">
+  <title id="title">Mean CPU utilization across eight cores</title>
+  <desc id="desc">Python 73.5 percent, early Rust 34.6 percent, optimized Rust 21.3 percent. Relative drop of 71.0 percent from Python to optimized Rust. Each track spans zero to one hundred percent.</desc>
+  <rect width="736" height="164" rx="12" fill="#101b2b"/>
+  <g fill="#2b3a4e">
+    <rect x="150" y="34" width="278" height="12" rx="4"/>
+    <rect x="150" y="76" width="278" height="12" rx="4"/>
+    <rect x="150" y="118" width="278" height="12" rx="4"/>
+  </g>
+  <rect x="150" y="34" width="204.33" height="12" rx="4" fill="#b4c3d7"/>
+  <rect x="150" y="76" width="96.19" height="12" rx="4" fill="#7cacff"/>
+  <rect x="150" y="118" width="59.21" height="12" rx="4" fill="#56dfc2"/>
+  <path d="M547 26V138" stroke="#344357" stroke-width="1.5"/>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="20" font-weight="500" fill="#edf3fb">
+    <text x="23" y="47">Python</text>
+    <text x="23" y="89">Early Rust</text>
+    <text x="23" y="131" fill="#65e7cb" font-weight="650">Optimized</text>
+    <g text-anchor="end" font-weight="600" font-size="22">
+      <text x="518" y="47">73.5%</text>
+      <text x="518" y="89">34.6%</text>
+      <text x="518" y="131" fill="#65e7cb">21.3%</text>
+    </g>
+    <g text-anchor="middle">
+      <text x="641" y="49" font-size="17" fill="#c3cfe0">8-core CPU</text>
+      <text x="641" y="98" font-size="41" font-weight="700" fill="#65e7cb">−71.0%</text>
+      <text x="641" y="128" font-size="17" fill="#c3cfe0">vs. Python</text>
+    </g>
+  </g>
+</svg>
