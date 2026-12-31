@@ -43,15 +43,16 @@ Across **34.5 hours** of logs from one IONIQ 5 PE, the early Rust builds used **
 - **[Cluster Studio](https://github.com/joongyu01/cluster)** replays CAN frames on a simulated instrument cluster.
 - **[Log Downloader](https://github.com/joongyu01/openpilot-log-downloader)** saves clips and logs by time range on Windows.
 
-<details>
-<summary>CAN-FD analysis · Cabana &amp; SavvyCAN</summary>
+[Projects](https://www.joongyu.co.kr/) · [BLE OBD diagnostics](https://github.com/ajouatom/openpilot/pull/653) · [Telegram](https://t.me/joongyu01)
+
+### CAN-FD analysis
 
 On an IONIQ 5 PE, the blind-spot flag disappeared when the turn signal came on. I traced it to a two-bit value decoded as one bit. [Merged fix](https://github.com/ajouatom/openpilot/pull/523)
 
-![CAN-FD signal traces in Cabana](assets/cabana-signal-analysis.png)
-
-![Bit-level inspection in SavvyCAN](assets/savvycan-byte-analysis.png)
-
-</details>
-
-[BLE OBD diagnostics](https://github.com/ajouatom/openpilot/pull/653) · [Telegram](https://t.me/joongyu01)
+<table>
+<tr><th width="50%">Cabana · Signal traces</th><th width="50%">SavvyCAN · Bit inspection</th></tr>
+<tr>
+<td><a href="assets/cabana-signal-analysis.png"><img src="assets/cabana-signal-analysis.png" width="440" alt="CAN-FD signals and recorded frames in Cabana"></a></td>
+<td><a href="assets/savvycan-byte-analysis.png"><img src="assets/savvycan-byte-analysis.png" width="440" alt="Individual CAN frame bits and bytes in SavvyCAN"></a></td>
+</tr>
+</table>
