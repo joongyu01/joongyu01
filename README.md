@@ -12,7 +12,7 @@ I design the system and use CPU profiles to find bottlenecks. Then I replay driv
 
 <p>
   <strong>Development environment</strong><br>
-  <img src="assets/ai-plans.svg" alt="Claude Max · ChatGPT Pro 500">
+  <img src="assets/ai-plans.svg" alt="Claude Ultra · ChatGPT Pro 500">
   <img src="assets/languages.svg" alt="Rust · Python · C++">
 </p>
 
@@ -31,7 +31,7 @@ I design the system and use CPU profiles to find bottlenecks. Then I replay driv
 
 <p>
   <strong>개발 환경</strong><br>
-  <img src="assets/ai-plans.svg" alt="Claude Max · ChatGPT Pro 500">
+  <img src="assets/ai-plans.svg" alt="Claude Ultra · ChatGPT Pro 500">
   <img src="assets/languages.svg" alt="Rust · Python · C++">
 </p>
 
@@ -52,7 +52,7 @@ I design the system and use CPU profiles to find bottlenecks. Then I replay driv
 
 <p>
   <strong>开发环境</strong><br>
-  <img src="assets/ai-plans.svg" alt="Claude Max · ChatGPT Pro 500">
+  <img src="assets/ai-plans.svg" alt="Claude Ultra · ChatGPT Pro 500">
   <img src="assets/languages.svg" alt="Rust · Python · C++">
 </p>
 
