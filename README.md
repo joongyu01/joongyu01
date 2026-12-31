@@ -166,6 +166,36 @@ Across [34.5 hours of logs](https://github.com/joongyu01/openpilot-optimized/blo
 
 </details>
 
+### Other systems I've built
+
+I keep many projects private to avoid revealing where I work. Here are three examples with identifying details left out.
+
+- **AI answer verification.** I checked each paragraph’s citations against the original text and made the system withhold a conclusion when independent reviews disagreed.
+- **Document rendering.** I detected page breaks within paragraphs by checking each line and added a notice when the renderer substituted a font.
+- **Data collection.** I validated data collected in batches and kept the last verified version whenever a batch was missing.
+
+<details>
+<summary><strong>한국어</strong> · 그 밖에 개발한 시스템</summary>
+
+소속이 드러나지 않도록 많은 프로젝트를 비공개로 관리하고 있습니다. 그중 세 가지는 구현 방식만 간략히 소개합니다.
+
+- **AI 답변 검증**　문단별 인용문을 원문과 대조하고, 독립적인 검토 결과가 엇갈리면 결론을 보류하도록 만들었습니다.
+- **문서 렌더링**　문단 중간에서 페이지가 바뀌는 지점을 줄 단위로 찾고, 글꼴 대체가 일어나면 표시하도록 했습니다.
+- **데이터 수집**　여러 부분으로 나눠 받은 데이터를 검증하고, 일부가 빠지면 마지막 정상본을 유지하도록 설계했습니다.
+
+</details>
+
+<details>
+<summary><strong>简体中文</strong> · 我开发的其他系统</summary>
+
+为了避免透露工作单位的信息，我将许多项目设为私有。这里仅介绍其中三个项目的实现思路。
+
+- **AI 回答核验**　我让系统逐段核对引文与原文，若独立复核的结果不一致，就暂不下结论。
+- **文档渲染**　我逐行检测段落内部的分页位置，并在渲染时发生字体替换的情况下提示用户。
+- **数据采集**　我对分批采集的数据进行校验。只要有部分数据缺失，系统就保留上一次通过校验的版本。
+
+</details>
+
 ### Tools
 
 <a href="https://www.joongyu.co.kr/cluster/"><img src="assets/cluster-hda.png" width="736" alt="Cluster Studio simulation of the Hyundai highway driving display with lane markings and the lead vehicle"></a>
