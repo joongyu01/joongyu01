@@ -1,29 +1,36 @@
 # Joongyu
 
-### 2012년 · Visual Basic 6
-
-여러 PC를 하나의 콘솔에서 제어하는 도구를 직접 만들며 공격자의 관점에서 네트워크와 운영체제를 파고들었습니다. 분산 서비스 거부(DDoS) 공격의 원리도 함께 연구했습니다. 지금은 공격 관련 개발과 연구를 하지 않습니다. 화면에 이상이 보이면 원인을 찾아 패킷 하나까지 거슬러 올라가는 습관은 지금도 남아 있습니다.
-
-### 현재 · 차량 통신과 시스템 최적화
-
-**현대차 CAN-FD** 신호를 분석하고 [CarrotPilot](https://github.com/ajouatom/openpilot)을 최적화합니다. 바이브 코딩으로 아이디어를 빠르게 시험한 뒤, 직접 주행 로그를 재생하고 CPU 사용률을 측정해 어떤 연산을 줄이고 어떤 처리 주기를 지킬지 판단합니다.
-
-<details>
-<summary><strong>English</strong> · <strong>简体中文</strong></summary>
-
-**2012 · Visual Basic 6**
+### 2012 · Visual Basic 6
 
 I built tools in Visual Basic 6 to control multiple PCs from a single console. Back then, I studied networks and operating systems from an attacker’s perspective. I also studied how distributed denial-of-service (DDoS) attacks work. I no longer develop or research attack tools or techniques. I still trace problems I see on screen back to individual packets.
 
-**Today**　I reverse engineer **Hyundai CAN-FD** signals and optimize [CarrotPilot](https://github.com/ajouatom/openpilot) on comma devices. I use vibe coding to prototype, then replay driving logs and profile CPU usage to decide what to change.
+### Today · Automotive & Systems Engineering
 
----
+I reverse engineer **Hyundai CAN-FD** signals and optimize [CarrotPilot](https://github.com/ajouatom/openpilot) on comma devices. I use vibe coding to prototype, then replay driving logs and profile CPU usage to decide what to change.
 
-**2012 年 · Visual Basic 6**
+<details>
+<summary>🇰🇷 <strong>한국어로 읽기</strong></summary>
+
+#### 2012년 · Visual Basic 6
+
+여러 PC를 하나의 콘솔에서 제어하는 도구를 직접 만들며 공격자의 관점에서 네트워크와 운영체제를 파고들었습니다. 분산 서비스 거부(DDoS) 공격의 원리도 함께 연구했습니다. 지금은 공격 관련 개발과 연구를 하지 않습니다. 화면에 이상이 보이면 원인을 찾아 패킷 하나까지 거슬러 올라가는 습관은 지금도 남아 있습니다.
+
+#### 현재 · 차량 통신과 시스템 최적화
+
+**현대차 CAN-FD** 신호를 분석하고 [CarrotPilot](https://github.com/ajouatom/openpilot)을 최적화합니다. 바이브 코딩으로 아이디어를 빠르게 시험한 뒤, 직접 주행 로그를 재생하고 CPU 사용률을 측정해 어떤 연산을 줄이고 어떤 처리 주기를 지킬지 판단합니다.
+
+</details>
+
+<details>
+<summary>🇨🇳 <strong>简体中文</strong></summary>
+
+#### 2012 年 · Visual Basic 6
 
 我曾用 Visual Basic 6 编写能在一个控制台上同时控制多台电脑的工具，从攻击者的角度研究网络和操作系统。当时我还研究了分布式拒绝服务（DDoS）攻击的原理。现在我已不再从事与攻击相关的开发和研究。至今我还保留着一个习惯，遇到屏幕上的异常，就一路追查到具体的数据包。
 
-**现在**　我分析现代汽车的 CAN-FD 信号，优化 CarrotPilot。我用 Vibe Coding 快速验证想法，再亲自回放行车日志，判断哪些计算可以省去、哪些更新频率必须保持。
+#### 现在 · 车辆通信与系统优化
+
+我分析现代汽车的 CAN-FD 信号，优化 CarrotPilot。我用 Vibe Coding 快速验证想法，再亲自回放行车日志，判断哪些计算可以省去、哪些更新频率必须保持。
 
 </details>
 
