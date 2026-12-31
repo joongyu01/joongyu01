@@ -1,6 +1,31 @@
 # Joongyu
 
-I reverse engineer **Hyundai CAN-FD** signals and optimize [CarrotPilot](https://github.com/ajouatom/openpilot) on comma devices. I use vibe coding to prototype, then replay driving logs and profile CPU usage to decide what to change.
+### 2012년 · Visual Basic 6
+
+여러 PC를 하나의 콘솔에서 제어하는 도구를 직접 만들며 공격자의 관점에서 네트워크와 운영체제를 파고들었습니다. 분산 서비스 거부(DDoS) 공격의 원리도 함께 연구했습니다. 지금은 공격 관련 개발과 연구를 하지 않습니다. 화면에 이상이 보이면 원인을 찾아 패킷 하나까지 거슬러 올라가는 습관은 지금도 남아 있습니다.
+
+### 현재 · 차량 통신과 시스템 최적화
+
+**현대차 CAN-FD** 신호를 분석하고 [CarrotPilot](https://github.com/ajouatom/openpilot)을 최적화합니다. 바이브 코딩으로 아이디어를 빠르게 시험한 뒤, 직접 주행 로그를 재생하고 CPU 사용률을 측정해 어떤 연산을 줄이고 어떤 처리 주기를 지킬지 판단합니다.
+
+<details>
+<summary><strong>English</strong> · <strong>简体中文</strong></summary>
+
+**2012 · Visual Basic 6**
+
+I built tools in Visual Basic 6 to control multiple PCs from a single console. Back then, I studied networks and operating systems from an attacker’s perspective. I also studied how distributed denial-of-service (DDoS) attacks work. I no longer develop or research attack tools or techniques. I still trace problems I see on screen back to individual packets.
+
+**Today**　I reverse engineer **Hyundai CAN-FD** signals and optimize [CarrotPilot](https://github.com/ajouatom/openpilot) on comma devices. I use vibe coding to prototype, then replay driving logs and profile CPU usage to decide what to change.
+
+---
+
+**2012 年 · Visual Basic 6**
+
+我曾用 Visual Basic 6 编写能在一个控制台上同时控制多台电脑的工具，从攻击者的角度研究网络和操作系统。当时我还研究了分布式拒绝服务（DDoS）攻击的原理。现在我已不再从事与攻击相关的开发和研究。至今我还保留着一个习惯，遇到屏幕上的异常，就一路追查到具体的数据包。
+
+**现在**　我分析现代汽车的 CAN-FD 信号，优化 CarrotPilot。我用 Vibe Coding 快速验证想法，再亲自回放行车日志，判断哪些计算可以省去、哪些更新频率必须保持。
+
+</details>
 
 ### [openpilot-optimized](https://github.com/joongyu01/openpilot-optimized) · Rust
 
@@ -15,20 +40,14 @@ Across **34.5 hours** of logs from one IONIQ 5 PE, early Rust builds averaged **
 
 [Measurements](https://github.com/joongyu01/openpilot-optimized/blob/carrot-wip-optimized/docs/optimized/measurements.md) · [Architecture](https://github.com/joongyu01/openpilot-optimized/blob/carrot-wip-optimized/rust/README.md) · [Commit history](https://github.com/joongyu01/openpilot-optimized/blob/carrot-wip-optimized/docs/optimized/history.md)
 
-**Optimization cases**　[한국어](https://github.com/joongyu01/openpilot-optimized/blob/carrot-wip-optimized/docs/optimized/cases-ko.md) · [English](https://github.com/joongyu01/openpilot-optimized/blob/carrot-wip-optimized/docs/optimized/cases-en.md) · [简体中文](https://github.com/joongyu01/openpilot-optimized/blob/carrot-wip-optimized/docs/optimized/cases-zh.md)
-
 ### Development journal
 
 <details>
-<summary><strong>한국어</strong> · VB6부터 차량 통신과 Rust 최적화까지</summary>
+<summary><strong>한국어</strong> · 개발 이력과 최적화 사례 5편</summary>
 
-#### 2012년　Visual Basic 6
-
-여러 PC를 하나의 콘솔에서 제어하는 도구를 직접 만들며 공격자의 관점에서 네트워크와 운영체제를 파고들었습니다. 그 일은 오래전에 접었습니다. 화면에 이상이 보이면 원인을 찾아 패킷 하나까지 거슬러 올라가는 습관은 지금도 남아 있습니다.
+[최적화 사례집 5편 읽기](https://github.com/joongyu01/openpilot-optimized/blob/carrot-wip-optimized/docs/optimized/cases-ko.md)
 
 #### 2026년 9월　주행 기록에서 시작한 분석
-
-지금은 현대차 CAN-FD 신호를 분석하고 CarrotPilot을 최적화합니다. 바이브 코딩으로 아이디어를 빠르게 시험하고, 어떤 연산을 줄일지와 어떤 처리 주기를 지킬지는 직접 주행 로그를 재생하며 판단합니다.
 
 - **사각지대 경고가 깜빡이를 켜면 사라졌습니다.** 아이오닉 5 PE 주행 로그에서 값이 2인 71건 모두 경고가 꺼졌습니다. 두 비트짜리 신호를 한 비트로 읽고 있었습니다. DBC를 고치고 기존 값 0과 1도 다시 확인했습니다. [원본에 병합된 수정 #523](https://github.com/ajouatom/openpilot/pull/523)
 - **운전대 버튼 입력이 사라지는 경로를 찾았습니다.** Cap’n Proto 목록을 자기 자신에 다시 대입할 때 복사 전에 원본이 비워졌습니다. Python 목록에서 먼저 걸러 한 번만 대입하고 [회귀 테스트](https://github.com/ajouatom/openpilot/commit/fe135cd1ea0fa075862a71dd649392a833350fd4)를 추가했습니다.
@@ -55,15 +74,11 @@ Across **34.5 hours** of logs from one IONIQ 5 PE, early Rust builds averaged **
 </details>
 
 <details>
-<summary><strong>English</strong> · From VB6 to vehicle systems and Rust</summary>
+<summary><strong>English</strong> · Development log and 5 case studies</summary>
 
-#### 2012　Where I started
-
-I built tools in Visual Basic 6 to control multiple PCs from a single console. Back then, I studied networks and operating systems from an attacker’s perspective. I left that work behind years ago, but I still trace problems I see on screen back to individual packets.
+[Read the five optimization case studies](https://github.com/joongyu01/openpilot-optimized/blob/carrot-wip-optimized/docs/optimized/cases-en.md)
 
 #### September 2026　Following the evidence in driving logs
-
-Today I analyze Hyundai CAN-FD signals and optimize CarrotPilot. I use vibe coding to test ideas quickly, then replay driving logs to decide which work to skip and which update rates to preserve.
 
 - **Blind-spot warning.** On an IONIQ 5 PE the flag went false in all 71 logged occurrences of value 2. The DBC defined a two-bit signal as one bit. I corrected the width and rechecked values 0 and 1. [Merged fix #523](https://github.com/ajouatom/openpilot/pull/523)
 - **Lost steering-wheel inputs.** Reassigning a Cap’n Proto list to itself cleared it before copying. I filtered the Python list before a single assignment and added a [regression test](https://github.com/ajouatom/openpilot/commit/fe135cd1ea0fa075862a71dd649392a833350fd4).
@@ -90,15 +105,11 @@ Across [34.5 hours of logs](https://github.com/joongyu01/openpilot-optimized/blo
 </details>
 
 <details>
-<summary><strong>简体中文</strong> · 从 Visual Basic 6 到车辆通信与 Rust 优化</summary>
+<summary><strong>简体中文</strong> · 开发记录与五个优化案例</summary>
 
-#### 2012 年　从系统内部开始
-
-我曾用 Visual Basic 6 编写能在一个控制台上同时控制多台电脑的工具，从攻击者的角度研究网络和操作系统。多年前我就停止了这方面的工作。至今我还保留着一个习惯，遇到屏幕上的异常，就一路追查到具体的数据包。
+[阅读五个性能优化案例](https://github.com/joongyu01/openpilot-optimized/blob/carrot-wip-optimized/docs/optimized/cases-zh.md)
 
 #### 2026 年 9 月　从实车日志找线索
-
-现在我分析现代汽车的 CAN-FD 信号，优化 CarrotPilot。我用 Vibe Coding 快速验证想法，再亲自回放行车日志，判断哪些计算可以省去、哪些更新频率必须保持。
 
 - **打转向灯时，盲区提示消失了。** 在 IONIQ 5 PE 的日志里，信号值为 2 的 71 次记录都被判成无车。DBC 用一位读取了两位信号。我修正了位宽，并复查了值为 0 和 1 的情况。[已合并的修复 #523](https://github.com/ajouatom/openpilot/pull/523)
 - **方向盘按键事件丢失。** Cap’n Proto 列表赋给自身时，复制之前就清空了源数据。我先过滤 Python 列表，再一次性赋值，并补充了[回归测试](https://github.com/ajouatom/openpilot/commit/fe135cd1ea0fa075862a71dd649392a833350fd4)。
